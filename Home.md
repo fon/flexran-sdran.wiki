@@ -6,8 +6,8 @@ For more general information regarding the project please have a look at the off
 
 ## Tutorials
 
-*[Running FlexRAN for a single eNB (USRP B210) and a COTS UE] (FlexRANwithCOTSUE)
+*[Running FlexRAN for a single eNB (USRP B210) and a COTS UE](FlexRANwithCOTSUE)
 
-*[Using FlexRAN control delegation for downlink scheduling] (FlexRANControlDelegation)
+*[Using FlexRAN control delegation for downlink scheduling](FlexRANControlDelegation)
 
 
